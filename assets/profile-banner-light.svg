@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title description">
+  <title id="title">Evidence to decision</title>
+  <desc id="description">Three separate evidence paths meet at a review point before one decision is recorded.</desc>
+  <rect width="1200" height="180" rx="12" fill="#eaf1f2"/>
+  <path d="M38 32v116" stroke="#23878e" stroke-width="5" stroke-linecap="round"/>
+  <text x="62" y="80" fill="#173246" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="700" letter-spacing="1.5">EVIDENCE</text>
+  <text x="62" y="137" fill="#173246" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="700" letter-spacing="1.5">TO DECISION</text>
+  <path d="M725 47h122l104 43M725 90h226M725 133h122l104-43" fill="none" stroke="#829ea8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M995 90h147" fill="none" stroke="#23878e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="725" cy="47" r="7" fill="#23878e"/>
+  <circle cx="725" cy="90" r="7" fill="#23878e"/>
+  <circle cx="725" cy="133" r="7" fill="#23878e"/>
+  <circle cx="973" cy="90" r="20" fill="#bd8954"/>
+  <path d="m964 90 6 6 12-13" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1134" y="82" width="16" height="16" rx="3" fill="#23878e"/>
+</svg>
