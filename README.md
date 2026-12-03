@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cesco556/Cesco556/main/assets/profile-banner-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Cesco556/Cesco556/main/assets/profile-banner-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cesco556/Cesco556/main/assets/profile-banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cesco556/Cesco556/main/assets/profile-banner-light.svg">
   <img src="https://raw.githubusercontent.com/Cesco556/Cesco556/main/assets/profile-banner-light.svg" alt="Evidence to decision. Three evidence streams converge into one reviewed outcome.">
