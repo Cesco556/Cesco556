@@ -19,8 +19,10 @@ I have **5+ years of experience** across security operations, financial systems 
 
 - **Cyber Essentials Assessor**, The IASME Consortium Ltd · July 2026
 - **CompTIA Security+** (SY0-701) · 2025
-- MSc Cybersecurity, Machine Learning specialisation · Robert Gordon University
+- **MSc Cyber Security** · Robert Gordon University
 - BSc Banking and Finance, 2:1 · Nnamdi Azikiwe University
+
+My MSc work included a dissertation on prompt injection in an AML case assistant. Practical assessments covered disk, memory and network forensics, PHP/MySQL web security, and a two-stage intrusion detection system.
 
 ## Featured work
 
@@ -33,6 +35,6 @@ I have **5+ years of experience** across security operations, financial systems 
 | [AML Transaction Monitoring Engine](https://github.com/Cesco556/aml-transaction-monitoring-engine) | Inspect the rules, tuning playbook and audit trail behind a financial crime alert. |
 | [Argus Investigator](https://github.com/Cesco556/argus-investigator) | A TypeScript investigation workspace connects evidence to an analyst’s disposition. The public demo uses fixture cases. |
 
-**AI security and prompt engineering.** The [AI security project](https://github.com/Cesco556/cybersecurity-analyst-portfolio/tree/main/programmes/18-ai-security-assurance) tests which case data an analyst assistant can access and which actions need approval. My postgraduate research examined whether models could support conclusions about synthetic transactions with the right records. The [SOC prompt evaluation](https://github.com/Cesco556/cybersecurity-analyst-portfolio/tree/main/programmes/19-prompt-engineering) compares two prompts on the same evidence and scores the accuracy of their claims, citations and decisions.
+**AI security and prompt engineering.** The [AI security project](https://github.com/Cesco556/cybersecurity-analyst-portfolio/tree/main/programmes/18-ai-security-assurance) tests which case data an analyst assistant can access and which actions need approval. For my MSc dissertation, I ran 1,440 controlled tests of an AML case assistant to measure how a cite-or-refuse rule affected responses to injected instructions and the availability of usable answers. The [SOC prompt evaluation](https://github.com/Cesco556/cybersecurity-analyst-portfolio/tree/main/programmes/19-prompt-engineering) compares two prompts on the same evidence and scores the accuracy of their claims, citations and decisions.
 
 [Production-readiness findings](https://github.com/Cesco556/cybersecurity-analyst-portfolio/blob/main/READINESS.md) · [Next ten senior security programmes](https://github.com/Cesco556/cybersecurity-analyst-portfolio/blob/main/NEXT_TEN.md)
